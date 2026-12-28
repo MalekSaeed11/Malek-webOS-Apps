@@ -1,20 +1,36 @@
 {
-"packages": [
-{
-"id": "com.malek.voxelrealmstv",
-"title": "Voxel Realms TV",
-"iconUri": "https://raw.githubusercontent.com/MalekSaeed11/Malek-webOS-Apps/main/apps/Voxel%20Realms%20TV/icon.png",
-"manifest": {
-"id": "com.malek.voxelrealmstv",
-"version": "1.0.0",
-"type": "web",
-"title": "Voxel Realms TV",
-"appDescription": "Voxel Realms adapted for LG webOS TVs.",
-"ipkUrl": "https://github.com/MalekSaeed11/Malek-webOS-Apps/releases/download/v1.0.0/Voxel.Realms.TV.ipk",
-"ipkHash": {
-"sha256": "a9827311b0fc44af331cf0ee07e23722629e9b62c7a0da2623eb32d147826ee8"
-}
-}
-}
-]
+  "packages": [
+    {
+      "id": "com.malek.voxelrealmstv",
+      "title": "Voxel Realms TV",
+      "iconUri": "https://raw.githubusercontent.com/MalekSaeed11/Malek-webOS-Apps/main/apps/Voxel%20Realms%20TV/icon.png",
+      "manifest": {
+        "id": "com.malek.voxelrealmstv",
+        "version": "1.0.0",
+        "type": "web",
+        "title": "Voxel Realms TV",
+        "appDescription": "Voxel Realms adapted for LG webOS TVs.",
+        "ipkUrl": "https://github.com/MalekSaeed11/Malek-webOS-Apps/releases/download/v1.0.0/Voxel.Realms.TV.ipk",
+        "ipkHash": {
+          "sha256": "a9827311b0fc44af331cf0ee07e23722629e9b62c7a0da2623eb32d147826ee8"
+        }
+      }
+    },
+    {
+      "id": "com.malek.blockybasics3dtv",
+      "title": "Blocky Basics 3D TV",
+      "iconUri": "https://raw.githubusercontent.com/MalekSaeed11/Malek-webOS-Apps/main/apps/Blocky%20Basics%203D%20TV/icon.png",
+      "manifest": {
+        "id": "com.malek.blockybasics3dtv",
+        "version": "1.0.0",
+        "type": "web",
+        "title": "Blocky Basics 3D TV",
+        "appDescription": "Blocky Basics 3D adapted for LG webOS TVs.",
+        "ipkUrl": "https://github.com/MalekSaeed11/Malek-webOS-Apps/releases/download/bb3dtv-v1.0.0/Blocky.Basics.3D.TV.ipk",
+        "ipkHash": {
+          "sha256": "8f3eed8655d805fd84fc8b28bd4ecef6d4b1f149ec60b30814c83063117a3ba8"
+        }
+      }
+    }
+  ]
 }
