@@ -1,0 +1,10 @@
+{
+"id": "com.malek.blockybasics3dtv",
+"version": "1.0.0",
+"vendor": "Malek",
+"type": "web",
+"main": "index.html",
+"title": "Blocky Basics 3D TV",
+"icon": "icon.png",
+"largeIcon": "largeIcon.png"
+}
