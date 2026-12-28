@@ -1,0 +1,22 @@
+/* webOS 5 (Chromium 68) lacks inset, clamp(), min(), aspect-ratio, env() and flex gap */
+#game,#game canvas,#bloom,#underwater,#hud,#touch,.screen{top:0;left:0;right:0;bottom:0}
+h1{font-size:84px}
+.btn{min-width:320px}.btn.s{min-width:0}
+label{width:320px}.list{width:560px;max-width:94vw}#invbox{width:520px;max-width:96vw}
+#stats{top:6px}#hotbar{bottom:8px}#bars{bottom:66px}#stick{left:24px;bottom:24px}#tJump,#tSneak{right:24px}#tBreak,#tPlace{right:96px}#tInv{right:10px}#tPause{right:64px}
+.tv .screen{justify-content:flex-start}.tv .screen>:first-child{margin-top:auto}.tv .screen>:last-child{margin-bottom:auto}
+.tv .screen>*{flex-shrink:0;margin-top:6px;margin-bottom:6px}
+.tv h1{font-size:96px}.tv h2{font-size:40px}
+.tv .btn{min-width:460px;font-size:26px;padding:14px 22px}.tv .btn.s{min-width:0;font-size:22px;margin-left:12px}
+.tv label,.tv .srow,.tv .wrow,.tv .small,.tv input,.tv select{font-size:22px}.tv .wrow small{font-size:18px}
+.tv label{width:460px}.tv .list{width:900px;max-height:58vh}.tv .wrow,.tv .srow{margin-bottom:6px;flex-shrink:0}
+.tv #invbox{width:760px;max-height:80vh}.tv #invbox .h{font-size:20px}.tv .grid .slot{height:76px}.grid .slot{height:52px}
+.tv .slot{width:64px;height:64px;margin:0 2px}.tv .ic{width:46px;height:46px}.tv .slot b{font-size:18px}.tv .grid .slot{width:100%;margin:0}
+.tv #hotbar{bottom:28px}.tv #bars{bottom:112px}.tv .bar{width:220px;height:16px;margin:0 8px}.tv .bar.big{width:420px;height:24px}
+.tv #stats{left:32px;top:24px;font-size:20px}
+.tv .tvf{outline:5px solid #ffd54a!important;outline-offset:2px;box-shadow:0 0 18px #ffd54a}
+#tvpad{position:fixed;right:28px;bottom:140px;display:none;flex-direction:column;z-index:5}
+#tvpad button{width:150px;height:56px;margin-top:8px;font:bold 20px monospace;color:#fff;background:rgba(0,0,0,.5);border:2px solid #fff8}
+#tvpad button:hover{border-color:#ffd54a;background:rgba(90,98,110,.9)}
+#tvask{position:fixed;top:0;left:0;right:0;bottom:0;z-index:20;display:flex;flex-direction:column;align-items:center;justify-content:center;background:rgba(0,0,0,.92);font-size:28px}
+#tvask>*{margin:10px}

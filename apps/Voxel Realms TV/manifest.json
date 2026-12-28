@@ -1,0 +1,9 @@
+{
+  "id": "com.malek.voxelrealmstv",
+  "version": "1.0.0",
+  "title": "Voxel Realms TV",
+  "description": "Voxel Realms adapted for LG webOS TVs.",
+  "type": "web",
+  "ipkUrl": "YOUR_IPK_DOWNLOAD_URL",
+  "sha256": "a9827311b0fc44af331cf0ee07e23722629e9b62c7a0da2623eb32d147826ee8"
+}
