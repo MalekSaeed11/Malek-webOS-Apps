@@ -1,0 +1,9 @@
+{
+  "id": "com.malek.sprunkipyramixedtv",
+  "version": "1.0.0",
+  "vendor": "Malek Saeed",
+  "type": "web",
+  "main": "index.html",
+  "title": "Sprunki Pyramixed TV",
+  "icon": "icon.png"
+}
